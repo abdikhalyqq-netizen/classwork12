@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <style>
+    body {
+      margin: 0px;
+    }
+    .header {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 10px;
+      padding: 20px;
+    }
+    .left {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .middle input {
+      display: flex;
+      align-items: start;
+      justify-content: start;
+      padding-left: 30px;
+      font-size: 30px;
+      padding-right: 900px;
+      padding-top: 15px;
+      padding-bottom: 15px;
+      border-radius: 100px;
+    }
+    .right {
+      gap: 30px;
+    }
+    .mid1 {
+      background-color: skyblue;
+      padding: 40px;
+      padding-left: 200px;
+      padding-right: 200px;
+    }
+    .headMid {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .headMid button {
+      padding: 10px;
+      padding-left: 20px;
+      padding-right: 20px;
+    }
+    .midMid {
+      display: flex;
+      flex-direction: row;
+      gap: 30px;
+    }
+    .box {
+      background-color: white;
+      height: 200px;
+      width: 235px;
+      border-radius: 10px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 100px;
+    }
+    .col {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      font-size: 20px;
+    }
+    .hidden {
+      display: none !important;
+    }
+    .sidebar {
+      display: flex;
+      flex-direction: column;
+      position: absolute;
+      top: 100px;
+      background-color: white;
+      padding: 20px;
+      box-shadow: 0 0 30px -10px;
+      border-radius: 10px;
+    }
+    .point-bar {
+      display: flex;
+      flex-direction: column;
+      position: absolute;
+      top: 80px;
+      right: 20px;
+      z-index: 1000;
+    }
+    .point-bar img {
+      border-radius: 20px;
+    }
+    .point-bar2 {
+      display: flex;
+      flex-direction: column;
+      position: absolute;
+      top: 80px;
+      right: 20px;
+      z-index: 1000;
+    }
+    .point-bar2 img {
+      border-radius: 20px;
+    }
+  </style>
+  <body>
+    <div class="header">
+      <div class="left">
+        <button class="menu-btn">
+          <img
+            src="https://static.thenounproject.com/png/708429-200.png"
+            width="30"
+            height="30"
+          />
+        </button>
+        <div class="sidebar hidden">
+          <h2>Google Forms</h2>
+          <hr />
+          <p>Docs</p>
+          <p>Sheets</p>
+          <p>Slides</p>
+          <p>Vids</p>
+          <p>Form</p>
+          <hr />
+          <p>Settings</p>
+          <p>Help & Feedback</p>
+          <hr />
+          <p>Drive</p>
+          <hr />
+        </div>
+        <img src="logo.png" width="70" height="80" />
+        <h1>Forms</h1>
+      </div>
+      <div class="middle">
+        <input type="text" placeholder="Search" />
+      </div>
+      <div class="right">
+        <button class="point-btn">
+          <img
+            src="https://static.thenounproject.com/png/708429-200.png"
+            width="40"
+            height="40"
+          />
+        </button>
+        <div class="point-bar hidden">
+          <img src="bar.png" width="400px" />
+        </div>
+        <button class="point-btn2">
+          <img
+            src="https://static.thenounproject.com/png/708429-200.png"
+            width="40"
+            height="40"
+          />
+        </button>
+        <div class="point-bar2 hidden">
+          <img src="bar2.png" width="400px" />
+        </div>
+      </div>
+    </div>
+    <div class="mid1">
+      <div class="headMid">
+        <div class="left">
+          <h1>Create Forms</h1>
+        </div>
+        <div class="right">
+          <button>templates</button>
+        </div>
+      </div>
+      <div class="midMid">
+        <div class="col">
+          <div class="box">+</div>
+          <p>Empty forms</p>
+        </div>
+        <div class="col">
+          <div class="box"></div>
+          <p>Contact informations</p>
+        </div>
+        <div class="col">
+          <div class="box"></div>
+          <p>answer for requests</p>
+        </div>
+        <div class="col">
+          <div class="box"></div>
+          <p>invetment for dinner</p>
+        </div>
+        <div class="col">
+          <div class="box"></div>
+          <p>order t-shirts</p>
+        </div>
+        <div class="col">
+          <div class="box"></div>
+          <p>register to competition</p>
+        </div>
+      </div>
+    </div>
+  </body>
+  <script>
+    const menuBtn = document.querySelector(".menu-btn");
+    const solga = document.querySelector(".sidebar");
+    menuBtn.addEventListener("click", function () {
+      solga.classList.toggle("hidden");
+    });
+
+    const pointBtn = document.querySelector(".point-btn");
+    const pointBar = document.querySelector(".point-bar");
+    pointBtn.addEventListener("click", function () {
+      pointBar.classList.toggle("hidden");
+    });
+
+    const pointBtn2 = document.querySelector(".point-btn2");
+    const pointBar2 = document.querySelector(".point-bar2");
+    pointBtn2.addEventListener("click", function () {
+      pointBar2.classList.toggle("hidden");
+    });
+  </script>
+</html>
